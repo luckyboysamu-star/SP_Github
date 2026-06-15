@@ -20,10 +20,10 @@ namespace Github
 
         public void ToonInfo()
         {
-            Console.WriteLine("Recept: " + Naam);
-            Console.WriteLine("Moeilijkheidsgraad: " + Moeilijkheidsgraad);
+            Console.WriteLine($"Dit recept heet {Naam}.");
+            Console.WriteLine($"De moeilijkheidsgraad is {Moeilijkheidsgraad}.");
             Console.WriteLine("Bereidingstijd: " + Bereidingstijd);
-            Console.WriteLine("Ingrediënten:");
+            Console.WriteLine("De ingrediënten zijn:");
             foreach (var ingrediënt in Ingrediënten)
             {
                 Console.WriteLine(" - " + ingrediënt);
