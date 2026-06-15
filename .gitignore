@@ -1,0 +1,81 @@
+# Build Folders
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Visual Studio Code
+.vscode/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userprefs
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# .NET Core
+*.dbmdl
+*.bak
+*.log
+*.vspscc
+*.vssscc
+
+# Rider
+.idea/
+*.sln.iml
+
+# JetBrains Rider temporary files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+
+# Rider project files
+*.DotSettings.user
+
+# Local test and coverage results
+TestResults/
+*.coverage
+*.coveragexml
+
+# Inspect or other tools
+*.pdb
+*.cache
+*.ilk
+*.log
+*.sdf
+*.db
+
+# Publish folder
+publish/
+
+# Local history
+.history/
