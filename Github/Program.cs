@@ -7,12 +7,14 @@ namespace Github
     {
         public string Naam { get; set; }
         public string Moeilijkheidsgraad { get; set; }
+        public string Bereidingstijd { get; set; }
         public List<string> Ingrediënten { get; set; }
 
-        public Recept(string naam, string moeilijkheidsgraad, List<string> ingrediënten)
+        public Recept(string naam, string moeilijkheidsgraad, string bereidingstijd, List<string> ingrediënten)
         {
             Naam = naam;
             Moeilijkheidsgraad = moeilijkheidsgraad;
+            Bereidingstijd = bereidingstijd;
             Ingrediënten = ingrediënten;
         }
 
@@ -20,6 +22,7 @@ namespace Github
         {
             Console.WriteLine("Recept: " + Naam);
             Console.WriteLine("Moeilijkheidsgraad: " + Moeilijkheidsgraad);
+            Console.WriteLine("Bereidingstijd: " + Bereidingstijd);
             Console.WriteLine("Ingrediënten:");
             foreach (var ingrediënt in Ingrediënten)
             {
@@ -35,6 +38,7 @@ namespace Github
             var recept = new Recept(
                 "Pasta met tomatensaus",
                 "Gemiddeld",
+                "30 minuten",
                 new List<string> { "Pasta", "Tomaten", "Knoflook", "Olijfolie", "Basilicum" }
             );
 
